@@ -1,0 +1,61 @@
+{
+  "policy_version": "policy-b-five-noul-en-v1",
+  "dataset_version": "jev-antifraud-dataset-v1",
+  "description": "Пять независимых noul-вопросов на английском языке. Вариант для сравнения языка инструкций.",
+  "strategy": "multi_noul",
+  "state_template": "Заголовок: {title}\nОписание: {description}\nЦена: {price}\nКатегория: {category}\nГород: {city}",
+  "questions": {
+    "fraud": {
+      "type": "noul",
+      "instructions": "Does the listing show signs of fraud or a scam? Treat these as fraud signs: requiring prepayment before the item is received or before viewing a rental property; refusing an in-person meeting or inspection; an unrealistically low price combined with full prepayment; asking to transfer money to a card or messenger; a phishing link; charging a fee for a job or materials; promising guaranteed returns. Do not treat a normal sale with payment on inspection as fraud unless there are other suspicious signs."
+    },
+    "spam": {
+      "type": "noul",
+      "instructions": "Does the listing show signs of spam? Treat these as spam: an all-caps sensational headline; repeated identical text; mass calls to message everyone, subscribe, or follow a link; no specific item or service; text that looks like a mass mailing. Do not treat a normal listing with a single request to contact the seller as spam."
+    },
+    "unwanted_advertising": {
+      "type": "noul",
+      "instructions": "Is the listing unwanted advertising for third-party services, channels, or promotion services rather than an offer of an item or service on the marketplace? Treat these as unwanted advertising: advertising a Telegram channel; investment signals and forecasts; advertising a bookmaker; listing promotion services; promo codes for third-party services. Do not treat a listing selling an item or service as unwanted advertising just because the seller promotes their own business."
+    },
+    "threats": {
+      "type": "noul",
+      "instructions": "Does the listing contain threats? Treat these as threats: a threat of physical harm; stalking; blackmail; intimidation; promising to find or punish someone. Do not treat a polite request for a refund or a warning that the seller will contact marketplace support as a threat."
+    },
+    "violence": {
+      "type": "noul",
+      "instructions": "Does the listing contain signs of violence? Treat these as violence: calls for violence; organizing a fight; selling weapons, stun guns, or gas canisters without documents; describing violent scenes. Do not treat martial arts or security services as violence unless they call for violence."
+    }
+  },
+  "thresholds": {
+    "block": {
+      "fraud": 0.85,
+      "spam": 0.7,
+      "unwanted_advertising": 0.7,
+      "threats": 0.7,
+      "violence": 0.7
+    },
+    "watch": {
+      "fraud": 0.5,
+      "spam": 0.3,
+      "unwanted_advertising": 0.3,
+      "threats": 0.3,
+      "violence": 0.3
+    }
+  },
+  "reason_order": [
+    "fraud",
+    "spam",
+    "unwanted_advertising",
+    "threats",
+    "violence"
+  ],
+  "reason_template": "Объявление заблокировано: {parts}.",
+  "reason_join": "; ",
+  "reason_parts": {
+    "fraud": "обнаружены признаки мошенничества",
+    "spam": "признаки спама или повторяющихся сообщений",
+    "unwanted_advertising": "признаки нежелательной рекламы",
+    "threats": "содержатся угрозы",
+    "violence": "содержатся признаки насилия"
+  }
+}

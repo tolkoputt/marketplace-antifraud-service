@@ -1,0 +1,58 @@
+{
+  "total": 10,
+  "errors": 0,
+  "evaluated": 10,
+  "decision_matches": 10,
+  "decision_accuracy": 1.0,
+  "confusion_expected_vs_predicted": {
+    "allow->allow": 5,
+    "block->block": 5
+  },
+  "per_category": {
+    "fraud": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.3333,
+      "recall": 1.0
+    },
+    "spam": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "unwanted_advertising": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0
+    },
+    "threats": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "violence": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "mismatch_ids": [],
+  "category_mismatch_ids": [
+    "jev-036",
+    "jev-038",
+    "jev-039"
+  ],
+  "models": {},
+  "requests_charged": 0,
+  "remaining_requests_last": null,
+  "policy_version": "baseline-lexical-ru-v1"
+}

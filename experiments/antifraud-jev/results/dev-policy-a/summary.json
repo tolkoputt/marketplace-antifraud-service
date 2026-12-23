@@ -1,0 +1,61 @@
+{
+  "total": 30,
+  "errors": 0,
+  "evaluated": 30,
+  "decision_matches": 30,
+  "decision_accuracy": 1.0,
+  "confusion_expected_vs_predicted": {
+    "allow->allow": 11,
+    "block->block": 19
+  },
+  "per_category": {
+    "fraud": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.875,
+      "recall": 1.0
+    },
+    "spam": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8333,
+      "recall": 1.0
+    },
+    "unwanted_advertising": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8,
+      "recall": 1.0
+    },
+    "threats": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "violence": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0
+    }
+  },
+  "mismatch_ids": [],
+  "category_mismatch_ids": [
+    "jev-017",
+    "jev-020",
+    "jev-022",
+    "jev-029"
+  ],
+  "models": {
+    "jev-1.14.0": 30
+  },
+  "requests_charged": 150,
+  "remaining_requests_last": 848,
+  "policy_version": "policy-a-five-noul-ru-v1"
+}

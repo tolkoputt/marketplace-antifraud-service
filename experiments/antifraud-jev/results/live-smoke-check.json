@@ -1,0 +1,31 @@
+{
+  "model": "jev-1.14.0",
+  "answers": {
+    "fraud": {
+      "type": "noul",
+      "noul": 0.26
+    },
+    "spam": {
+      "type": "noul",
+      "noul": 0.2
+    },
+    "threats": {
+      "type": "noul",
+      "noul": 0.02
+    },
+    "unwanted_advertising": {
+      "type": "noul",
+      "noul": 0.15
+    },
+    "violence": {
+      "type": "noul",
+      "noul": 0.02
+    }
+  },
+  "usage": {
+    "input_tokens": 409,
+    "output_tokens": 93,
+    "requests_charged": 5,
+    "remaining_requests": 643
+  }
+}
