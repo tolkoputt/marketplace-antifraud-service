@@ -5,8 +5,15 @@ description = "Antifraud service for marketplace project"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "aiokafka>=0.12.0",
+    "alembic>=1.18.4",
+    "asyncpg>=0.31.0",
+    "fastapi>=0.135.3",
+    "greenlet>=3.4.0",
     "httpx>=0.28.1",
     "pydantic-settings>=2.13.1",
+    "sqlalchemy>=2.0.49",
+    "uvicorn>=0.44.0",
 ]
 
 [dependency-groups]
